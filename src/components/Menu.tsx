@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Star, Leaf, Fish, Beef } from 'lucide-react';
+import { Star, Leaf, Fish } from 'lucide-react';
 
 interface MenuItem {
   id: number;
